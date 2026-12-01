@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-11-30",
-  "released_count": 40,
+  "last_checked": "2026-12-02",
+  "released_count": 42,
   "total_prepared": 14,
   "lessons": [
     {
@@ -1519,6 +1519,82 @@
           "vi": "xuất trình; giới thiệu",
           "present": "je présente",
           "passe_compose": "j'ai présenté"
+        }
+      ],
+      "kind": "review"
+    },
+    {
+      "day": 41,
+      "level": "B1",
+      "title": "Ôn tập — Une promenade",
+      "story": "Après le déjeuner, Antoine se promène le long de la rivière. Il remarque un petit pont en pierre et s'arrête pour prendre une photo. Le paysage lui rappelle son enfance.",
+      "vocabulary": [
+        {
+          "word": "la rivière",
+          "vi": "dòng sông",
+          "example": "La rivière traverse la ville."
+        },
+        {
+          "word": "le pont",
+          "vi": "cây cầu",
+          "example": "Nous traversons le pont."
+        },
+        {
+          "word": "le paysage",
+          "vi": "phong cảnh",
+          "example": "Le paysage est magnifique."
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "remarquer",
+          "vi": "nhận thấy",
+          "present": "je remarque",
+          "passe_compose": "j'ai remarqué"
+        },
+        {
+          "infinitive": "se promener",
+          "vi": "đi dạo",
+          "present": "je me promène",
+          "passe_compose": "je me suis promené(e)"
+        }
+      ],
+      "kind": "review"
+    },
+    {
+      "day": 42,
+      "level": "A2",
+      "title": "Ôn tập — Un cours de français",
+      "story": "Pendant le cours, Ana ne comprend pas une expression. Elle demande au professeur de répéter plus lentement. Après plusieurs exemples, elle réussit à utiliser l'expression.",
+      "vocabulary": [
+        {
+          "word": "l'expression",
+          "vi": "cách diễn đạt",
+          "example": "Cette expression est utile."
+        },
+        {
+          "word": "lentement",
+          "vi": "chậm rãi",
+          "example": "Parlez lentement, s'il vous plaît."
+        },
+        {
+          "word": "réussir",
+          "vi": "thành công; làm được",
+          "example": "Je réussis l'exercice."
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "répéter",
+          "vi": "lặp lại",
+          "present": "je répète",
+          "passe_compose": "j'ai répété"
+        },
+        {
+          "infinitive": "utiliser",
+          "vi": "sử dụng",
+          "present": "j'utilise",
+          "passe_compose": "j'ai utilisé"
         }
       ],
       "kind": "review"
